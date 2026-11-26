@@ -1,0 +1,11 @@
+work/
+build/
+out/
+zig-cache/
+.zig-cache/
+zig-out/
+*.o
+*.a
+*.bin
+*.egp3
+TF_OMEGA.lock

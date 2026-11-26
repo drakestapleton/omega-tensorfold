@@ -1,0 +1,11 @@
+# SPDX-License-Identifier: Apache-2.0
+# Pinned seeded-Omega core compiler and pure-Omega source provenance for omega-tensorfold.
+OMEGA_MV_REPO=https://github.com/drakestapleton/omega-mv
+OMEGA_MV_COMMIT=5132074dcc8a4a55e7acaa06be9d9b8698ead402
+OMC_PATH=seed/out/omc
+OMC_SHA256=85b84c6de85083e4d9d2368015c1ddcab3d863aada922be0e63d774dddf23134
+NATIVE_OM_SHA256=9b850656591efe6d19a0075930ead944e84dd14aef1f41450385e531b9bdf80f
+TF_OMEGA_UNIT_SHA256=ccbce509e52455aa10f89f1da8ea8c9d802e993b313ca679bf3c4007564cc1aa
+TF_LOCK_VERIFY_SHA256=45774e832a62667e958a94ca88c25beb7373761d276a56ef548279245b372677
+ABI_VERSION=2
+PROFILE=OM-2
