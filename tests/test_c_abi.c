@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: Apache-2.0
+/* SPDX-License-Identifier: MIT
  * bridge/tensorfold-omega/tests/test_c_abi.c
  *
  * Independent C ABI v2 caller verifying:

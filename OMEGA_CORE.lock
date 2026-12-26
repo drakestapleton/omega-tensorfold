@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: MIT
 # Pinned seeded-Omega core compiler and pure-Omega source provenance for omega-tensorfold.
 OMEGA_MV_REPO=https://github.com/drakestapleton/omega-mv
 OMEGA_MV_COMMIT=5132074dcc8a4a55e7acaa06be9d9b8698ead402

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: MIT
 // bridge/tensorfold-omega/src/omega_plugin.zig
 //
 // Zero-touch Zig ABI v2 drop-in plugin for TensorFold (`--backend omega`).

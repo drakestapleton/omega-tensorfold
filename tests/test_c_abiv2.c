@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: Apache-2.0
+/* SPDX-License-Identifier: MIT
  * tests/test_c_abiv2.c
  *
  * Native C ABI v2 verification harness linking directly against the generated

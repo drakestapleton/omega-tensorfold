@@ -1,5 +1,5 @@
 #!/bin/sh
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: MIT
 # gate.sh: Cross-architecture (Linux aarch64 & x86_64) verification gate for omega-tensorfold.
 #
 # Verifies:

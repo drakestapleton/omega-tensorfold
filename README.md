@@ -103,4 +103,4 @@ TensorFold keeps its existing default engine untouched. When the user passes `-D
 
 ## License
 
-Apache-2.0 — see [`LICENSE`](LICENSE).
+The first-party software and accompanying documentation use the [MIT License](LICENSE). Sources copied from the specific revision in [OMEGA_CORE.lock](OMEGA_CORE.lock) retain their original notices. See [NOTICE](NOTICE).

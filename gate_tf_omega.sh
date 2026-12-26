@@ -1,5 +1,5 @@
 #!/bin/sh
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: MIT
 # bridge/tensorfold-omega/gate_tf_omega.sh
 # End-to-end verification gate for the optional TensorFold Zig ABI v2 plugin on DGX Spark.
 set -eu

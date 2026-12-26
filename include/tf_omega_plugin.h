@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: Apache-2.0
+/* SPDX-License-Identifier: MIT
  * bridge/tensorfold-omega/include/tf_omega_plugin.h
  *
  * C ABI v2 declarations for the optional zero-touch TensorFold Omega plugin
